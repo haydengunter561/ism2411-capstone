@@ -1,0 +1,64 @@
+Small-Business Loan Portfolio Analysis
+
+Hayden Gunter
+ISM2411 – Business Data Analysis Capstone
+
+
+
+Introduction
+
+
+
+This analysis focuses on a dataset of small business loans spanning 8 different industries. It analyses the variation in business profit, loan default and interest charge data. Python and pandas were utilised to analyse and format the data.
+
+
+
+Data Preparation
+
+
+
+There were originally 5,000 rows of data in 11 columns. Duplicate rows were deleted (totaling 40). Blank region data was categorised as ‘unknown’ and blank credit score data was imputed using the median. Furthermore, loan and profit variables were formatted as numbers. Industry data was also standardised. Incorrect date data was formatted to be blank. The resulting data set then consisted of 4,960 rows.
+
+
+
+Analysis of Data
+
+
+
+1. How do average profits vary between industries?
+
+
+
+Average profits were analysed for each industry. Technology had the highest average profit of around $3,227. Conversely, Restaurants had the lowest average profit of around -$6,695.
+
+
+
+2. Which industries experience the greatest level of loan default?
+
+
+
+Loan default data was analysed and categorised by industry. Restaurants showed the greatest level of loan default (136 instances) and Retail was next (95 instances). Healthcare experienced the smallest amount of loan default (29 instances).
+
+
+
+3. How do average interest charges differ between industries?
+
+
+
+Average interest charges were analysed for each industry. Restaurants experienced the highest average interest charge of around 10.96%. Conversely, Professional Services had the lowest average interest charge of around 9.43%.
+
+
+
+Analysis
+
+
+
+Reflect on the significance of your analysis. Why may there be variation in business profits? To what extent are loan default data indicative of industry performance? What could variations in interest charges suggest? Identify further information that may aid understanding of the above points.
+
+
+
+Conclusion
+
+
+
+Briefly describe what you learnt from the analysis of the small business loan data. Outline the most interesting aspects of your analysis and identify areas that you would wish to explore further.
