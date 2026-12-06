@@ -38,7 +38,7 @@ Cleaning included:
 - `capstone_hayden.py` - Python analysis code
 - `data/` - Original and cleaned datasets
 - `charts/` - Data visualizations
-- `capstone_report.pdf` - Final project report (to be added)
+- `capstone_report.pdf` - Final project report 
 
 ## Results
 
@@ -47,3 +47,7 @@ The analysis compares average loan profitability, default counts, and interest r
 ## Presentation
 
 [YouTube presentation link: (https://youtu.be/xH2D1ZIPkgc)](https://youtu.be/xH2D1ZIPkgc)
+
+## Conclusion
+
+This project helped me develop my Python skills and learn how to clean, analyze, and visualize business data. It also showed me how data analysis can help identify patterns and provide useful information for business decisions.
