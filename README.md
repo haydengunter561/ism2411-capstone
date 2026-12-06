@@ -46,4 +46,4 @@ The analysis compares average loan profitability, default counts, and interest r
 
 ## Presentation
 
-YouTube presentation link: To be added.
+[YouTube presentation link: (https://youtu.be/xH2D1ZIPkgc)](https://youtu.be/xH2D1ZIPkgc)
